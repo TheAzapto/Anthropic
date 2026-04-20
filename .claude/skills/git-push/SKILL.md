@@ -1,17 +1,29 @@
 ---
-name: git-push
-description: Push to active branch
+name: git-github
+description: Description on how to use Git Common Git Commands
 ---
 
-When writing a PR description:
+# pushing changes
 
-1. Run `git add .`
-2. Write a commit message following these instructions
+When pushing changes on a branch description:
+
+1. Run `git pull`
+2. Run `git add .`
+3. Write a commit message following these instructions
 
 ## Describe
 One sentence explaining what changed.
 
-3. Run `git commit -m "<commit message>"`
-4. Run `git push`
+4. Run `git commit -m "<commit message>"`
+5. Run `git push`
 
-if you encounter any errors, inform the user
+if you encounter any errors, inform the user with next steps
+
+# Branching
+
+when the user wants to do changes, suggest branching. if the user wants to branch, do the following
+
+1. Run `git fetch --all`
+2. Run `git branch -m <branch-name>`
+
+and then proceed to '# pushing changes' section
